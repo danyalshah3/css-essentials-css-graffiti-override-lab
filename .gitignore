@@ -40,3 +40,5 @@ Thumbs.db
 ###########
 art/wall.psd
 Gemfile.lock
+config.bat
+node_modules
